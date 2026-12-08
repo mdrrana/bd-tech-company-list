@@ -418,3 +418,7 @@ A comprehensive directory of 400 Bangladesh-based software houses, startups, IT 
 | 402 | CloudJinix | Dhaka | Cloud VPS, KVM Infrastructure & BDIX Hosting | [Website](https://jinix.cloud/) | [LinkedIn](https://www.linkedin.com/search/results/companies/?keywords=CloudJinix) |
 | 403 | FiberNox | Dhaka | Next-Gen ISP Billing, Network ERP & Automation | [Website](https://fibernox.com/) | [LinkedIn](https://www.linkedin.com/search/results/companies/?keywords=FiberNox) |
 | 404 | SMSBD.Asia | Dhaka | High-Speed Bulk SMS, OTP Gateway & Telecom API | [Website](https://smsbd.asia/) | [LinkedIn](https://www.linkedin.com/search/results/companies/?keywords=SMSBD) |
+
+---
+
+Maintained by [mdrrana.dev](https://mdrrana.dev) & [FiberNox Engineering](https://fibernox.com)
